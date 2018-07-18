@@ -236,6 +236,31 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
 }
 ```
 
+## 貼文按讚數
+糟了... 要分開拿, 很麻煩
+```
+curl -XGET https://graph.facebook.com/v3.0/540088262692058_2049334615100741/insights/post_reactions_like_total?period=lifetime
+```
+```
+{
+  "data": [
+    {
+      "name": "post_reactions_like_total",
+      "period": "lifetime",
+      "values": [
+        {
+          "value": 26
+        }
+      ],
+      "title": "Lifetime Total Like Reactions of a post.",
+      "description": "Lifetime: Total like reactions of a post.",
+      "id": "540088262692058_2049334615100741/insights/post_reactions_like_total/lifetime"
+    }
+  ]
+}
+```
+
+
 ## 觀看來粉絲頁的頻率
 ```
 curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/page_posts_impressions_frequency_distribution?period=day
@@ -283,4 +308,5 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/page_posts_i
   ]
 }
 ```
+
 
