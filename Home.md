@@ -237,28 +237,151 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
 ```
 
 ## 貼文按讚數
-糟了... 要分開拿, 很麻煩
+有點麻煩, 可能要一篇一篇拿
 ```
-curl -XGET https://graph.facebook.com/v3.0/540088262692058_2049334615100741/insights/post_reactions_like_total?period=lifetime
+curl -XGET https://graph.facebook.com/v3.0/540088262692058/posts?fields=id,message,child_attachments,reactions
 ```
 ```
 {
   "data": [
     {
-      "name": "post_reactions_like_total",
-      "period": "lifetime",
-      "values": [
-        {
-          "value": 26
-        }
-      ],
-      "title": "Lifetime Total Like Reactions of a post.",
-      "description": "Lifetime: Total like reactions of a post.",
-      "id": "540088262692058_2049334615100741/insights/post_reactions_like_total/lifetime"
-    }
-  ]
-}
-```
+      "id": "540088262692058_2049334615100741",
+      "message": "【古娃娃的麥片挑戰😲】
+小編好喜歡看古娃娃吃東西 超療癒的😋
+這次她挑戰連續六天吃麥片+運動🏃‍♂
+好吃麥片在這裡👉http://bit.ly/2mptCIP
+古娃娃的最愛現正特價中 快趁399免運帶回家
+是哪款呢? 嘿嘿嘿看完影片就知道~",
+      "reactions": {
+        "data": [
+          {
+            "id": "272024870236805",
+            "name": "Bazinga Bazanga",
+            "type": "WOW"
+          },
+          {
+            "id": "2422741967739538",
+            "name": "莊條條",
+            "type": "LIKE"
+          },
+          {
+            "id": "858702977657768",
+            "name": "Song Lin",
+            "type": "LIKE"
+          },
+          {
+            "id": "1169335996441876",
+            "name": "Ying Yi Chen",
+            "type": "LIKE"
+          },
+          {
+            "id": "2246650672018366",
+            "name": "林妤臨",
+            "type": "LIKE"
+          },
+          {
+            "id": "2126551570921400",
+            "name": "廖美婷",
+            "type": "LIKE"
+          },
+          {
+            "id": "1725193177588979",
+            "name": "張婷媗",
+            "type": "LOVE"
+          },
+          {
+            "id": "1007062946124266",
+            "name": "郭玉樺",
+            "type": "LIKE"
+          },
+          {
+            "id": "1894888790531370",
+            "name": "劉怡牛",
+            "type": "LIKE"
+          },
+          {
+            "id": "1741116059328684",
+            "name": "Pei-hsuan  Shen",
+            "type": "LIKE"
+          },
+          {
+            "id": "1890159377701547",
+            "name": "Jamin Lu",
+            "type": "LIKE"
+          },
+          {
+            "id": "911426525734917",
+            "name": "黃玥玥",
+            "type": "LIKE"
+          },
+          {
+            "id": "2161706607442046",
+            "name": "林昱潔",
+            "type": "LIKE"
+          },
+          {
+            "id": "1835361493210836",
+            "name": "유헤자",
+            "type": "LIKE"
+          },
+          {
+            "id": "1969811026365389",
+            "name": "Irene Hsieh",
+            "type": "LIKE"
+          },
+          {
+            "id": "2039044362781851",
+            "name": "Ping Hsu",
+            "type": "LIKE"
+          },
+          {
+            "id": "540088262692058",
+            "name": "早餐吃麥片 MorningShop",
+            "type": "LIKE"
+          },
+          {
+            "id": "2257280614286540",
+            "name": "許茵茵",
+            "type": "LIKE"
+          },
+          {
+            "id": "1726624514102302",
+            "name": "葉子寧",
+            "type": "LIKE"
+          },
+          {
+            "id": "1980570685294626",
+            "name": "楊慧心",
+            "type": "LIKE"
+          },
+          {
+            "id": "2172179869463889",
+            "name": "Imi Cheng",
+            "type": "LIKE"
+          },
+          {
+            "id": "1744682872246373",
+            "name": "丁琳丁琳",
+            "type": "LIKE"
+          },
+          {
+            "id": "2482371185110129",
+            "name": "Ting-Yun Wang",
+            "type": "LIKE"
+          },
+          {
+            "id": "1258770617592885",
+            "name": "Paggie Lu",
+            "type": "LIKE"
+          },
+          {
+            "id": "1041258156033977",
+            "name": "楊鏡可",
+            "type": "LIKE"
+          }
+        ]
+      }
+    },```
 
 
 ## 觀看來粉絲頁的頻率
