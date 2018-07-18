@@ -1,63 +1,11 @@
 ## 指標文件
-Page: https://developers.facebook.com/docs/graph-api/reference/page/
-Page Insight: https://developers.facebook.com/docs/graph-api/reference/v3.0/insights
-裡面有一些 page post impression 指標(但大多都是給 page admin 看的)
-### 範例
-觀看來粉絲頁的頻率
-```
-curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/page_posts_impressions_frequency_distribution?period=day
-```
-
-看下列資料, 可以知道有人一天上這個粉絲頁 20 次, crazy...
-```
-{
-  "data": [
-    {
-      "name": "page_posts_impressions_frequency_distribution",
-      "period": "day",
-      "values": [
-        {
-          "value": {
-            "1": 98464,
-            "2": 20329,
-            "3": 7654,
-            "4": 3919,
-            "5": 2104,
-            "11-20": 366,
-            "21+": 95,
-            "6-10": 2682
-          },
-          "end_time": "2018-07-15T07:00:00+0000"
-        },
-        {
-          "value": {
-            "1": 101073,
-            "2": 20033,
-            "3": 7847,
-            "4": 4549,
-            "5": 2814,
-            "11-20": 665,
-            "21+": 170,
-            "6-10": 4194
-          },
-          "end_time": "2018-07-16T07:00:00+0000"
-        }
-      ],
-      "title": "Daily Page Posts Frequency Distribution",
-      "description": "Daily: The number of people who saw your Page posts, broken down by how many times people saw your posts. (Unique Users)",
-      "id": "540088262692058/insights/page_posts_impressions_frequency_distribution/day"
-    }
-  ]
-}
-```
-
-## 粉絲頁的 reaction 統計拿法
-沒拿到資料
-```
-curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/post_reactions_like_total?period=lifetime
-```
+* Page: https://developers.facebook.com/docs/graph-api/reference/page/
+* Page Insight: https://developers.facebook.com/docs/graph-api/reference/v3.0/insights
+* Post: https://developers.facebook.com/docs/graph-api/reference/v3.0/page/feed
+* Post Insight: https://developers.facebook.com/docs/graph-api/reference/insights#post_impressions
 
 
+## 範例
 ## 評價王 
 ```
 curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
@@ -283,6 +231,54 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
         "id": "2037711536249172"
       },
       "rating": 5
+    }
+  ]
+}
+```
+
+觀看來粉絲頁的頻率
+```
+curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/page_posts_impressions_frequency_distribution?period=day
+```
+
+看下列資料, 可以知道有人一天上這個粉絲頁 20 次, crazy...
+```
+{
+  "data": [
+    {
+      "name": "page_posts_impressions_frequency_distribution",
+      "period": "day",
+      "values": [
+        {
+          "value": {
+            "1": 98464,
+            "2": 20329,
+            "3": 7654,
+            "4": 3919,
+            "5": 2104,
+            "11-20": 366,
+            "21+": 95,
+            "6-10": 2682
+          },
+          "end_time": "2018-07-15T07:00:00+0000"
+        },
+        {
+          "value": {
+            "1": 101073,
+            "2": 20033,
+            "3": 7847,
+            "4": 4549,
+            "5": 2814,
+            "11-20": 665,
+            "21+": 170,
+            "6-10": 4194
+          },
+          "end_time": "2018-07-16T07:00:00+0000"
+        }
+      ],
+      "title": "Daily Page Posts Frequency Distribution",
+      "description": "Daily: The number of people who saw your Page posts, broken down by how many times people saw your posts. (Unique Users)",
+      "id": "540088262692058/insights/page_posts_impressions_frequency_distribution/day"
     }
   ]
 }
