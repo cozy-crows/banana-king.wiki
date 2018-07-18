@@ -236,7 +236,7 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
 }
 ```
 
-觀看來粉絲頁的頻率
+## 觀看來粉絲頁的頻率
 ```
 curl -XGET https://graph.facebook.com/v3.0/540088262692058/insights/page_posts_impressions_frequency_distribution?period=day
 ```
