@@ -236,7 +236,7 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
 }
 ```
 
-## 貼文按讚數
+## 按讚王
 有點麻煩, 可能要一篇一篇拿
 ```
 curl -XGET https://graph.facebook.com/v3.0/540088262692058/posts?fields=id,message,child_attachments,reactions
