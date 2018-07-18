@@ -237,7 +237,7 @@ curl -XGET https://graph.facebook.com/v3.0/540088262692058/ratings
 ```
 
 ## 按讚王
-有點麻煩, 可能要一篇一篇拿
+有點麻煩, 可能要一篇一篇拿, 可以縮小資料範圍 (7days 的貼文)
 ```
 curl -XGET https://graph.facebook.com/v3.0/540088262692058/posts?fields=id,message,child_attachments,reactions
 ```
